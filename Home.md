@@ -1,3 +1,4 @@
 Welcome to the rushabhdaya wiki!
 
-|name|roll.no|
+sl.no|name|roll.no
+--------|------|-------
